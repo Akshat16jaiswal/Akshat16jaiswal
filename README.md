@@ -1,4 +1,4 @@
-<a href="https://delicate-selkie-26f065.netlify.app"><img src="https://raw.githubusercontent.com/Akshat16jaiswal/portfolio/main/og.jpg" alt="Akshat Jaiswal, first-year B.Tech CSE (AI & ML) student at Chandigarh University" width="100%"></a>
+<a href="https://akshat-jaiswal.netlify.app"><img src="https://raw.githubusercontent.com/Akshat16jaiswal/portfolio/main/og.jpg" alt="Akshat Jaiswal, first-year B.Tech CSE (AI & ML) student at Chandigarh University" width="100%"></a>
 
 # Hi, I'm Akshat
 
@@ -6,7 +6,7 @@ I'm a first-year B.Tech CSE (AI & ML) student at Chandigarh University, Uttar Pr
 
 **Looking for:** a Python or machine learning internship, May to July 2027.
 
-**[Portfolio](https://delicate-selkie-26f065.netlify.app)** | **[Resume](https://github.com/Akshat16jaiswal/portfolio/blob/main/resume.pdf)** | **[LinkedIn](https://www.linkedin.com/in/akshat-jaiswal-5a7894340/)**
+**[Portfolio](https://akshat-jaiswal.netlify.app)** | **[Resume](https://github.com/Akshat16jaiswal/portfolio/blob/main/resume.pdf)** | **[LinkedIn](https://www.linkedin.com/in/akshat-jaiswal-5a7894340/)**
 
 ## Skills
 
